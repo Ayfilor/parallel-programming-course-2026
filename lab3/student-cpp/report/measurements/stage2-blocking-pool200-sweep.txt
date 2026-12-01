@@ -1,0 +1,7 @@
+impl blocking, 5000 search templates, deadline 300 ms, 20 s + 5 s warm-up per rate, options {pool=200}
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+     25     500    228.8    286.4    289.9   0.00    19.80     99.29      0        0      0      37.4        0       0   HOLDS
+     50    1000    228.4    286.3    346.4   0.20    23.00     99.17      0        0      0      37.6        0       0   HOLDS
+    100    2000    285.7    286.5    287.5   0.00   100.00     53.73      0        0      0      37.4        0       0   fails
+    200    4000    285.5    286.5    287.3   0.00   100.00      6.78      0        0      0      37.4        0       0   fails
+    300    6000    285.5    285.8    286.1   0.00   100.00      1.16      0        0      0      37.4        0       0   fails

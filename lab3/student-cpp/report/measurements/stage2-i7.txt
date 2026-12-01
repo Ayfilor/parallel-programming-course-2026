@@ -1,0 +1,3 @@
+impl student, 5000 search templates, deadline 300 ms, 5 s + 1 s warm-up per rate, options {}
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+      5      25    289.1    290.1    290.1   0.00   100.00      0.00      0        0      0       0.0        0       0   fails
